@@ -1,0 +1,29 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/1d1ksuq67-ioi.js"
+4:I[95248,["$3"],"default"]
+5:I[93580,["$3"],"default"]
+a:"/_next/static/chunks/1ys6wzrpg50xt.js"
+b:"/_next/static/chunks/1nu4_vz5t81h2.js"
+c:I[2971,["$3","$a","$b"],"Header"]
+d:I[10580,["$3","$a","$b"],"Image"]
+e:I[30800,["$3","$a","$b"],"AreaExplorer"]
+f:I[19926,["$3"],"OutletBoundary"]
+10:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[19926,["$3"],"$13"]
+15:"MetadataBoundary"
+16:I[19926,["$3"],"$15"]
+17:I[25177,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","$Lc",null,{"variant":"solid","active":"Ngành học & Nghề nghiệp"}],["$","main",null,{"children":[["$","section",null,{"className":"relative isolate overflow-hidden border-t-4 border-brand-400 bg-brand-50","children":[["$","div",null,{"className":"absolute inset-x-0 bottom-0 -z-10 h-[230px] md:inset-y-0 md:left-auto md:right-0 md:h-auto md:w-[66%]","children":[["$","$Ld",null,{"src":"/images/programs-lab.jpg","alt":"Sinh viên FPTU trong phòng máy","fill":true,"priority":true,"sizes":"(min-width:768px) 66vw, 100vw","className":"object-cover object-[60%_40%]"}],["$","div",null,{"className":"absolute inset-0 bg-gradient-to-b from-brand-50 via-transparent to-transparent md:bg-gradient-to-r md:via-brand-50/20","aria-hidden":true}]]}],["$","div",null,{"className":"wrap pb-[250px] pt-10 md:py-12 lg:py-14","children":[["$","p",null,{"className":"flex items-center gap-4 font-display text-xs font-bold uppercase tracking-[0.12em] text-brand-500","children":[["$","span",null,{"className":"h-0.5 w-6 bg-brand-500","aria-hidden":true}]," Our programs"]}],["$","h1",null,{"className":"mt-4 max-w-[460px] font-display text-[34px] font-bold leading-[1.15] text-ink sm:text-[44px]","children":["Khám phá ngành học.",["$","br",null,{}],["$","span",null,{"className":"text-brand-500","children":"Kiến tạo tương lai."}]]}],["$","p",null,{"className":"mt-5 max-w-[360px] text-[15px] leading-relaxed text-slate-800 md:mt-6 md:max-w-[320px] md:text-[13.5px]","children":"Tìm lĩnh vực phù hợp với thế mạnh, đam mê và định hướng nghề nghiệp của bạn tại Trường Đại học FPT."}]]}]]}],["$","$Le",null,{}]]}]],[["$","script","script-0",{"src":"/_next/static/chunks/1ys6wzrpg50xt.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/1nu4_vz5t81h2.js","async":true}]],["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$8"}}]]
+1:[["children",{"s":"nganh-hoc","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ef7123"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Ngành học | Trường Đại học FPT"}],["$","meta","1",{"name":"description","content":"Khám phá 5 lĩnh vực đào tạo và các chương trình tại Trường Đại học FPT."}],["$","meta","2",{"property":"og:title","content":"Ngành học | Trường Đại học FPT"}],["$","meta","3",{"property":"og:description","content":"Khám phá 5 lĩnh vực đào tạo và các chương trình tại Trường Đại học FPT."}],["$","meta","4",{"property":"og:locale","content":"vi_VN"}],["$","meta","5",{"property":"og:image","content":"https://daihoc.fpt.edu.vn/images/hero-graduation.jpg"}],["$","meta","6",{"property":"og:type","content":"website"}],["$","meta","7",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","8",{"name":"twitter:title","content":"Ngành học | Trường Đại học FPT"}],["$","meta","9",{"name":"twitter:description","content":"Khám phá 5 lĩnh vực đào tạo và các chương trình tại Trường Đại học FPT."}],["$","meta","10",{"name":"twitter:image","content":"https://daihoc.fpt.edu.vn/images/hero-graduation.jpg"}],["$","link","11",{"rel":"icon","href":"/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L17","12",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@18","v":null,"s":"$8"}},"u":"$@19","b":"pFmlG1GHLUd3S5emnZyQ8"}
+11:null
+19:true
+8:300
+8:C
+6:"$undefined"
+18:"$undefined"
+12:"$undefined"
